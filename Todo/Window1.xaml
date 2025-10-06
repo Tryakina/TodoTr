@@ -12,7 +12,7 @@
             <ColumnDefinition Width="865*"/>
         </Grid.ColumnDefinitions>
         <Image Margin="0,10,662,272" Source="/Image1.png" Stretch="Fill" Grid.ColumnSpan="2"/>
-        <Label Content="Добро пожаловать!" HorizontalAlignment="Left" Margin="442,47,0,0" FontSize="30" VerticalAlignment="Top" Grid.Column="1"/>
+        <Label Content="Добро пожаловать!" HorizontalAlignment="Left" Margin="442,64,0,0" FontSize="30" VerticalAlignment="Top" Grid.Column="1"/>
         <Button Content="Регистрация" HorizontalAlignment="Left" Margin="442,411,0,0" VerticalAlignment="Top" Height="53" Width="282"
         FontSize="18" Background="#FFF96060" Foreground="White" BorderBrush="#FFF96060" Grid.Column="1">
             <Button.Resources>
